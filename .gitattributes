@@ -1,0 +1,1 @@
+checkpoints/best_vgg16_transformer_flickr30k.pth filter=lfs diff=lfs merge=lfs -text

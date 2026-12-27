@@ -1,0 +1,13 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+data/
+checkpoints/last_vgg16_transformer_flickr30k.pth
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.streamlit/secrets.toml

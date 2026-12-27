@@ -1,0 +1,11 @@
+{
+    "model": "VGG16 + Transformer",
+    "dataset": "Flickr30k",
+    "evaluated_images": 3179,
+    "metrics": {
+        "BLEU-1": 0.6269574944071589,
+        "BLEU-4": 0.18511588550384592,
+        "METEOR": 0.38573080715131314,
+        "CIDEr": 0.3394482648586259
+    }
+}

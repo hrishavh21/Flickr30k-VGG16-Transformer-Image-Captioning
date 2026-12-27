@@ -1,0 +1,122 @@
+{
+    "test/flickr30k_25268.jpg": {
+        "greedy_caption": "three people are riding bikes on a street .",
+        "beam_caption": "three people are riding bikes on a city street .",
+        "length_norm_beam_caption": "three people are riding bikes on a city street .",
+        "reference_captions": [
+            "this couple is enjoying a bike ride through amsterdam and using their to find an especially interesting route .",
+            "a man with a stripe sweater and a woman with a gray sweater reading a map and a book .",
+            "a man and a woman with red bikes are stopped near a bridge .",
+            "a man and woman are standing with two red bicycles .",
+            "a couple is taking a break from bicycling ."
+        ]
+    },
+    "test/flickr30k_04078.jpg": {
+        "greedy_caption": "a girl in a black shirt is holding a camera .",
+        "beam_caption": "a girl in a black tank top is holding a camera .",
+        "length_norm_beam_caption": "a girl in a black tank top is looking at a camera .",
+        "reference_captions": [
+            "the little girl in the black and red top is holding a long wooden stick .",
+            "a young girl is pouting her lips and holding a long-handled tool .",
+            "a girl in a bathing suit carries a paddle .",
+            "the little girl is holding up a stick .",
+            "a little girl holds a wooden stick ."
+        ]
+    },
+    "test/flickr30k_09363.jpg": {
+        "greedy_caption": "a man in a green shirt is holding a large camera .",
+        "beam_caption": "a man in a green shirt is smiling .",
+        "length_norm_beam_caption": "a man in a green shirt is smiling .",
+        "reference_captions": [
+            "the person with the face paint and football jersey is sitting in bleachers",
+            "a person with face paint is staring at something from within a crowd .",
+            "nfl fan with their face painted white , blue , and yellow .",
+            "a football fan showing his by painting his face .",
+            "a sports fan is wearing face paint in the stands ."
+        ]
+    },
+    "test/flickr30k_28716.jpg": {
+        "greedy_caption": "a man in a black shirt and a woman playing a guitar .",
+        "beam_caption": "a man in a black shirt playing a guitar .",
+        "length_norm_beam_caption": "a man in a black shirt playing a guitar .",
+        "reference_captions": [
+            "a mariachi band is playing in someone 's yard , but only three players are visible .",
+            "mariachi musicians perform outdoors on guitars and a trumpet .",
+            "mexican mariachi band with the guitarist up front .",
+            "three mariachi band members play in a grass yard .",
+            "a group of three men play mariachi music ."
+        ]
+    },
+    "test/flickr30k_26600.jpg": {
+        "greedy_caption": "a man is jumping into the air while another man is holding a ball .",
+        "beam_caption": "a young man is jumping into the air .",
+        "length_norm_beam_caption": "a young man is jumping into the air .",
+        "reference_captions": [
+            "a female ballerina wearing a white tutu , stockings and ballerina shoes , holding christmas lights strikes a pose in a photo studio with a blue background .",
+            "a ballerina with white tutu and white christmas lights going down one arm and around her waist doing a dance pose .",
+            "a ballerina posing or dancing with a string of lit christmas lights wrapped her .",
+            "a beautiful ballerina with christmas lights wrapped around her body .",
+            "a ballerina poses with christmas lights ."
+        ]
+    },
+    "test/flickr30k_22232.jpg": {
+        "greedy_caption": "a group of people are walking down a street .",
+        "beam_caption": "a group of people are walking down the street .",
+        "length_norm_beam_caption": "a group of people are walking down the street .",
+        "reference_captions": [
+            "tourists in times square taking pictures with public figure , the naked cowboy .",
+            "two women are posing with the naked cowboy in times square , new york city .",
+            "a naked cowboy taking pictures with two ladies .",
+            "a naked cowboy gains the interest of many .",
+            "the naked cowboy in times square ."
+        ]
+    },
+    "test/flickr30k_20749.jpg": {
+        "greedy_caption": "a large group of people are standing around a large crowd .",
+        "beam_caption": "a large group of people are gathered in a park .",
+        "length_norm_beam_caption": "a large group of people are gathered in a park .",
+        "reference_captions": [
+            "a group of people in folding chairs and wheelchairs sit outside in the sun .",
+            "a large crowd of people and most of them are sitting on folding chairs .",
+            "many people are sitting in yellow folding chairs .",
+            "a large crowd of people at an outdoor event .",
+            "a large crowd of people are seated outdoors ."
+        ]
+    },
+    "test/flickr30k_13756.jpg": {
+        "greedy_caption": "a woman in a black shirt and jeans is sitting on a bench .",
+        "beam_caption": "a woman is sitting on a bench .",
+        "length_norm_beam_caption": "a woman is sitting on a bench .",
+        "reference_captions": [
+            "the older girl is laughing and holding the younger girl outside",
+            "two girls are enjoying themselves on a spinning platform .",
+            "two girls are sitting together on a spinning platform .",
+            "smiling girls sitting on rounded platform",
+            "two girls playing in a park ."
+        ]
+    },
+    "test/flickr30k_14038.jpg": {
+        "greedy_caption": "a girl in white is about to throw a ball .",
+        "beam_caption": "two young men playing volleyball .",
+        "length_norm_beam_caption": "two young men playing volleyball .",
+        "reference_captions": [
+            "the tennis player is hitting the ball with his racquet , while others watch the match .",
+            "a guy playing tennis , two nearby spectators , and a crowd watching .",
+            "the tennis player gets ready to hit the ball that is almost at him .",
+            "the tennis player wearing white hits the tennis ball .",
+            "a tennis player hitting a ball ."
+        ]
+    },
+    "test/flickr30k_23516.jpg": {
+        "greedy_caption": "a man sits on a green truck in front of a white truck .",
+        "beam_caption": "a man is sitting on a green tractor .",
+        "length_norm_beam_caption": "a man is sitting on a green tractor .",
+        "reference_captions": [
+            "a truck is on the side of the road with its hood up and a man with blue pants is underneath the front of the truck .",
+            "a man in overalls and gloves is laying underneath a truck .",
+            "a mechanic below a truck conducting repairs .",
+            "a is working on his truck .",
+            "a person is working on their truck ."
+        ]
+    }
+}
